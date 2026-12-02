@@ -421,7 +421,7 @@ export const esContent: LocalizedPortfolioContent = {
 				],
 				members: [
 					{name: "Joel van der Lee", role: "Gestor de proyectos - Artista técnico"},
-					{name: "Kiran Wook", role: "Programador de gameplay"},
+					{name: "Kiran Wood", role: "Programador de gameplay"},
 					{name: "Diana Fernández", role: "Programadora de IA de enemigos"},
 					{name: "Paul Atwal", role: "Artista técnico - Programador de audio - Diseñador técnico"},
 					{name: "Zander Aguirre", role: "Artista 3D - Animador - Rigger"},

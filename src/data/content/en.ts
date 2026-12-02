@@ -377,7 +377,7 @@ export const enContent: LocalizedPortfolioContent = {
                 photos: ["/Img/TheLastCourse/TLC1.png", "/Img/TheLastCourse/TLC2.png", "/Img/TheLastCourse/TLC3.png"],
                 members: [
                     {name:"Joel van der Lee", role:"Project manager - Tech artist"},
-                    {name:"Kiran Wook", role:"Gameplay programmer"},
+                    {name:"Kiran Wood", role:"Gameplay programmer"},
                     {name:"Diana Fernández", role:"Enemy AI programmer"},
                     {name:"Paul Atwal", role:"Tech artist - Audio programmer - Tech designer"},
                     {name:"Zander Aguirre", role:"3D artist - Animator - Rigger"},                    
