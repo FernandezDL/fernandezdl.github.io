@@ -27,7 +27,7 @@ export default function Projects({ projectList, tabTitles }: ProjectsProps) {
     
     return (
         <>
-            <div className="mt-4 grid w-full grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
+            <div className="mt-4 grid w-full grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3 text-contrast">
                 {projectList.map((project) => (
                     <button key={project.number} type="button" onClick={() => setSelectedProject(project)}
                          className=" w-full overflow-hidden rounded-md border-2 border-border 
@@ -41,12 +41,12 @@ export default function Projects({ projectList, tabTitles }: ProjectsProps) {
                         </div>
     
                         <div className="p-4">
-                            <div className="mb-2 flex items-center justify-between text-md lg:text-lg font-bold text-white">
+                            <div className="mb-2 flex items-center justify-between text-md lg:text-lg font-bold">
                                 <h3>{project.title}</h3>
                                 <p>{project.year}</p>
                             </div>
     
-                            <p className="text-xs lg:text-sm font-light text-white text-left">
+                            <p className="text-xs lg:text-sm font-light text-left">
                                 {project.description}
                             </p>
     
@@ -54,7 +54,7 @@ export default function Projects({ projectList, tabTitles }: ProjectsProps) {
                                 {project.tags.map((tag) => (
                                     <span
                                         key={tag}
-                                        className="rounded-md border-2 border-primary px-2 py-1 text-xs lg:text-md text-white"
+                                        className="rounded-md border-2 border-primary px-2 py-1 text-xs lg:text-md"
                                     >
                                         {tag}
                                     </span>

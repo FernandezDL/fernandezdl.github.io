@@ -71,7 +71,7 @@ export default async function PortfolioPage({params}: PortfolioPageProps) {
 					<p className="text-3xl lg:text-8xl font-bold mt-4">Diana Lucía <br/> Fernández Villatoro</p>
 
 					<div className="mt-8 lg:flex justify-between items-center w-full lg:w-3/4">
-						<p className="text-sm lg:text-md w-full lg:w-[70%]">{portfolioContent.nameSection.statement}</p>
+						<p className="text-md lg:text-lg w-full lg:w-[70%]">{portfolioContent.nameSection.statement}</p>
 
 						<div className="flex space-x-4 items-end shrink-0 mt-5 lg:mt-0">
 							<NavButton text={portfolioContent.nameSection.contactButton} section="#contact" />
@@ -84,33 +84,33 @@ export default async function PortfolioPage({params}: PortfolioPageProps) {
 
 		{/* About Section */}
 		<section id="about">
-			<div className="w-full bg-muted p-2 py-5 lg:py-10 lg:my-5">
+			<div className="w-full bg-muted-background p-2 py-5 text-contrast lg:py-10 lg:my-5">
 				<div className="mx-auto max-w-content">
 					{/* Title */}
 					<div className="px-5 lg:px-0 w-full flex items-center">
 						<p className="text-xs lg:text-sm font-light my-4 shrink-0">01 - {portfolioContent.sections[0].header}</p>
-						<div className="w-full h-px bg-foreground m-4"></div>
+						<div className="w-full h-px bg-contrast m-4"></div>
 						<p className="text-xs lg:text-sm font-light my-4 shrink-0">{portfolioContent.sections[0].title}</p>
 					</div>
 
 					<div className="mt-4 px-5 space-y-4 lg:px-0 lg:flex lg:space-x-4">
-						<p className="text-sm lg:text-md w-full lg:w-1/2">{portfolioContent.about.introduction}</p>
+						<p className="text-md lg:text-lg w-full lg:w-1/2">{portfolioContent.about.introduction}</p>
 
 						<div className="w-full lg:w-1/2">
-							<p className="text-sm lg:text-md">{portfolioContent.about.approach}</p>
+							<p className="text-md lg:text-lg">{portfolioContent.about.approach}</p>
 
 							<div className="space-y-4 lg:flex w-full mt-6">
 								<div className="w-full lg:w-[35%]">
-									<p className="text-sm lg:text-md font-extrabold lg:text-center">{portfolioContent.about.basedIn}</p>
-									<p className="text-sm lg:text-md font-medium lg:text-center">Guatemala</p>
+									<p className="text-md lg:text-lg font-extrabold lg:text-center">{portfolioContent.about.basedIn}</p>
+									<p className="text-md lg:text-lg font-medium lg:text-center">Guatemala</p>
 								</div>
 								<div className="w-full lg:w-[40%]">
-									<p className="text-sm lg:text-md font-bold lg:text-center">{portfolioContent.about.availability}</p>
-									<p className="text-sm lg:text-md font-medium lg:text-center">{portfolioContent.about.oportunities}</p>
+									<p className="text-md lg:text-lg font-bold lg:text-center">{portfolioContent.about.availability}</p>
+									<p className="text-md lg:text-lg font-medium lg:text-center">{portfolioContent.about.oportunities}</p>
 								</div>
 								<div className="w-full lg:w-1/3">
-									<p className="text-sm lg:text-md font-bold lg:text-center">{portfolioContent.about.languages}</p>
-									<p className="text-sm lg:text-md font-medium lg:text-center">ES · EN</p>
+									<p className="text-md lg:text-lg font-bold lg:text-center">{portfolioContent.about.languages}</p>
+									<p className="text-md lg:text-lg font-medium lg:text-center">ES · EN</p>
 								</div>
 							</div>
 						</div>
@@ -139,12 +139,12 @@ export default async function PortfolioPage({params}: PortfolioPageProps) {
 
 		{/* Projects */}
 		<section id="projects">
-			<div className="w-full bg-muted p-5 lg:p-10 my-5">
+			<div className="w-full bg-muted-background p-5 lg:p-10 my-5 text-contrast">
 				<div className="mx-auto max-w-content">
 					{/* Title */}
 					<div className="w-full flex items-center">
 						<p className="text-xs lg:text-sm font-light my-4 shrink-0">03 - {portfolioContent.sections[2].header}</p>
-						<div className="w-full h-px bg-foreground m-4"></div>
+						<div className="w-full h-px bg-contrast m-4"></div>
 						<p className="text-xs lg:text-sm font-light my-4 shrink-0">{portfolioContent.sections[2].title}</p>
 					</div>
 
@@ -164,7 +164,7 @@ export default async function PortfolioPage({params}: PortfolioPageProps) {
 						<p className="text-xs lg:text-sm font-light my-4 shrink-0">{portfolioContent.sections[3].title}</p>
 					</div>
 
-					<div className="mt-6 ml-2 lg:ml-10 pl-4 border-l-2 border-primary ">
+					<div className="mt-6 ml-2 lg:ml-10 pl-4 border-l-2 border-foreground">
 						<WorkExperience workExperienceList={portfolioContent.workExperience} />
 					</div>
 				</div>
@@ -172,16 +172,16 @@ export default async function PortfolioPage({params}: PortfolioPageProps) {
 		</section>
 
 		{/* Academic Experience */}
-		<div className="w-full p-5 lg:p-10 my-5 bg-muted">
+		<div className="w-full p-5 lg:p-10 my-5 bg-muted-background text-contrast">
 			<div className="mx-auto max-w-content">
 				{/* Title */}
 				<div className="w-full flex items-center">
 					<p className="text-xs lg:text-sm font-light my-4 shrink-0">05 - {portfolioContent.sections[4].header}</p>
-					<div className="w-full h-px bg-foreground m-4"></div>
+					<div className="w-full h-px bg-contrast m-4"></div>
 					<p className="text-xs lg:text-sm font-light my-4 shrink-0">{portfolioContent.sections[4].title}</p>
 				</div>
 
-				<div className="mt-6 ml-2 lg:ml-10 pl-4 border-l-2 border-primary ">
+				<div className="mt-6 ml-2 lg:ml-10 pl-4 border-l-2 border-contrast ">
 					<AcademicExperience academicExperienceList={portfolioContent.academicExperience} />
 				</div>
 			</div>

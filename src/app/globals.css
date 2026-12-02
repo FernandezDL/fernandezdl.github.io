@@ -18,12 +18,14 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-muted: var(--muted);
+  --color-muted-background: var(--muted-background);
   --color-primary: var(--primary);
   --color-secondary: var(--secondary);
   --color-accent: var(--accent);
   --color-border: var(--border);
   --color-navbar: var(--navbar);
   --color-switch: var(--switch);
+  --color-contrast: var(--contrast);
 
   /* ----- Layout global ----- */
   --container-content: 80rem; /* 1280px */
@@ -39,12 +41,14 @@
   --background: #FFF0F3;
   --foreground: #FF758F;
   --muted: #FFB3C1;
+  --muted-background: #FFE5EC;
   --primary: #590D22;
   --secondary: #A4133C;
   --accent: #FF4D6D;
   --border: #800F2F;
   --navbar: #FF758F;
   --switch: #FF758F;
+  --contrast: #800F2F;
 }
 
 /* ===== Web Development ===== */
@@ -53,12 +57,14 @@ html[data-theme="light"] [data-area="web"]{
   --background: #FFF0F3;
   --foreground: #FF758F;
   --muted: #FFB3C1;
+  --muted-background: #FFE5EC;
   --primary: #590D22;
   --secondary: #A4133C;
   --accent: #FF4D6D;
   --border: #800F2F;
   --navbar: #590D22;
   --switch: var(--foreground);
+  --contrast: #800F2F;
 }
 
 /* ----- Dark Mode -----*/
@@ -66,39 +72,45 @@ html[data-theme="dark"] [data-area="web"]{
   --background: #17070D;
   --foreground: #FFE5EC;
   --muted: #C98797;
+  --muted-background: #8F2D4A;
   --primary: #FF8FA3;
   --secondary: #FF4D6D;
   --accent: #FF758F;
   --border: #8F2D4A;
   --navbar: #4A1025;
   --switch: var(--foreground);
+  --contrast: #FFE5EC;
 }
 
 /* ===== Game Development ===== */
-/* ----- Light mode ----- */
-html[data-theme="light"] [data-area="games"]{
-  --background: #E0FBFC;
-  --foreground: #253237;
-  --muted: #5C6B73;
-  --primary: #253237;
-  --secondary: #5C6B73;
-  --accent: #9DB4C0;
-  --border: #9DB4C0;
-  --navbar: #253237;
-  --switch: #border;
+/* ----- Light Mode ----- */
+html[data-theme="light"] [data-area="games"] {
+  --background: #FBF6FA;
+  --foreground: #38243F;
+  --muted: #785D80;
+  --muted-background: #E9CDEC;
+  --primary: #895394;
+  --secondary: #CCB3D5;
+  --accent: #BB96C6;
+  --border: #A88BB3;
+  --navbar: #D5A9DF;
+  --switch: var(--foreground);
+  --contrast: #38243F;
 }
 
 /* ----- Dark Mode -----*/
-html[data-theme="dark"] [data-area="games"]{
-  --background: #253237;
-  --foreground: #E0FBFC;
-  --muted: #9DB4C0;
-  --primary: #C2DFE3;
-  --secondary: #9DB4C0;
-  --accent: #E0FBFC;
-  --border: #5C6B73;
-  --navbar: #33474E;
+html[data-theme="dark"] [data-area="games"] {
+  --background: #211526;
+  --foreground: #F2F7FF;
+  --muted: #B2A6CF;
+  --muted-background: #38243F;
+  --primary: #D2A3F5;
+  --secondary: #9D71E8;
+  --accent: #B2C9FF;
+  --border: #78568C;
+  --navbar: #50305D;
   --switch: var(--foreground);
+  --contrast: #FFFFFF;
 }
 
 body {

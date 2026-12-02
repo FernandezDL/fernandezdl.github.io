@@ -352,8 +352,8 @@ export const esContent: LocalizedPortfolioContent = {
 			]
 			},
             {
-				number: 2, title: "The Last Course", description: "Juego de combate y cocina Top-Down", image: "/Img/TheLastCourse.png", tags: ["Unity", "C#", "GitHub"], year: 2026,
-				overview: "",
+				number: 2, title: "The Last Course", description: "Juego de combate y cocina isométrico", image: "/Img/TheLastCourse.png", tags: ["Unity", "C#", "GitHub"], year: 2026,
+				overview: "«The Last Course» es un juego isométrico 3D de combate y cocina en el que Chef —el mejor chef del mundo— debe cocinar y acabar con unos monstruos gastronómicos para hacerse con sus habilidades y recuperar su salud, que se va agotando cada vez más.",
 				problems: [],
 				goals: {
 					description: "",
@@ -361,11 +361,18 @@ export const esContent: LocalizedPortfolioContent = {
 				},
 				myRole: [],
 				technologies: [],
-				hostedLink: "",
+				hostedLink: "https://mojo-jojoel.itch.io/the-last-course",
 				githubLink: null,
 				videos: [],
 				photos: null,
-				members: null
+				members: [
+                    {name:"Joel van der Lee", role:"Project manager - Tech artist"},
+                    {name:"Kiran Wook", role:"Gameplay programmer"},
+                    {name:"Diana Fernández", role:"Enemy AI programmer"},
+                    {name:"Paul Atwal", role:"Tech artist - Audio programmer - Tech designer"},
+                    {name:"Zander Aguirre", role:"3D artist - Animator - Rigger"},                    
+                    {name:"Luis Lozano", role:"Level designer"},                    
+                ]
 			},
 			{
 				number: 4,
@@ -374,14 +381,41 @@ export const esContent: LocalizedPortfolioContent = {
 				image: "/Img/Conversation-on-the-sofa/conversation1.png",
 				tags: ["Unity", "C#", "GitHub"],
 				year: 2025,
-				overview: "",
-				problems: [],
+				overview: "Conversation on the sofa es una experiencia narrativa interactiva sobre una conversación difícil entre dos personas, Amy y Ethan. Es un juego conversacional corto en el que el jugador toma decisiones que afectan el tono y el rumbo del diálogo.",
+				problems: [
+					{
+						title: "Tema tiempo",
+						description: "",
+						id: "time"
+					},
+					{
+						title: "Síndrome del impostor",
+						description: "",
+						id: "impostor-syndrome"
+					},
+				],
 				goals: {
 					description: "",
 					objectives: []
 				},
-				myRole: [],
-				technologies: [],
+				myRole: [
+					{
+						title: "Solo programmer",
+						tasks: [
+							"Creación de la historia y narrativa del juego",
+							"Desarrollo completo del juego",
+						],
+						id: "solo"
+					},
+				],
+				technologies: [
+					"Unity",
+					"C#",
+					"Mixamo",
+					"Git & GitHub",
+					"Photoshop",
+					"Meshy"
+				],
 				hostedLink: "https://fernandezdl.itch.io/conversation-on-the-sofa",
 				githubLink: "https://github.com/FernandezDL/conversation-on-the-sofa.git",
 				videos: [],
@@ -394,19 +428,77 @@ export const esContent: LocalizedPortfolioContent = {
 			},
             {
 				number: 3, title: "Card-Jitsu Remake", description: "Remake del juego de Club Penguin", image: "/Img/Cardjitsu.png", tags: ["Python", "Photoshop", "Kivy"], year: 2023,
-				overview: "",
-				problems: [],
+				overview: "Este proyecto es un remake 2D de Card-Jitsu, el minijuego de cartas originalmente presentado en el popular juego Club Penguin. El juego fue creado como proyecto final del curso de Inteligencia Artificial en la Universidad del Valle de Guatemala. Ofrece una experiencia de juego de aproximadamente dos minutos que permite al jugador competir contra un oponente controlado por inteligencia artificial, diseñado para ofrecer un desafío justo y mejorar continuamente su estrategia a través de partidas repetidas.",
+				problems: [
+					{
+						title: "Un oponente justo pero desafiante",
+						description: "Uno de los principales problemas identificados en el juego original era que el oponente NPC resultaba imposible de derrotar hasta que el jugador alcanzaba cierto nivel de experiencia. Para nuestro remake, el reto principal fue crear un agente de inteligencia artificial capaz de ofrecer una partida difícil pero justa, en la que el jugador no sintiera que el resultado estaba predeterminado.\n" +
+							"Para lograr este equilibrio, implementamos un algoritmo de Q-Learning que permitía al agente mejorar su estrategia mediante prueba y error. En lugar de seguir un conjunto fijo de pasos predefinidos, el agente aprendía a evaluar distintas acciones con base en las reglas del juego y en los resultados obtenidos durante partidas anteriores.\n" +
+							"El agente fue entrenado inicialmente mediante más de 40,000 partidas simuladas y posteriormente con más de 100 partidas contra jugadores reales, lo que ayudó al modelo a adaptarse a decisiones y patrones que no necesariamente estaban representados durante las simulaciones.\n",
+						id: "fair-opponent"
+					},
+					{
+						title: "La estrategia del agente",
+						description: "Otro reto importante fue determinar qué comportamiento debía priorizar la inteligencia artificial. Consideramos dos enfoques principales: seleccionar acciones que maximizaran sus probabilidades de ganar o elegir acciones más seguras que minimizaran sus probabilidades de perder.\n" +
+							"Finalmente decidimos priorizar la victoria. Esto produjo un oponente más proactivo, que trabajaba activamente para alcanzar una condición de victoria en lugar de elegir repetidamente acciones defensivas. También hizo que las partidas se sintieran más dinámicas y atractivas para el jugador.\n",
+						id: "strategy"
+					},
+					{
+						title: "Gestión de gráficos en tiempo real",
+						description: "Este juego contiene múltiples elementos gráficos animados e interactivos que deben actualizarse constantemente durante cada partida. Por esta razón, gestionar estas actualizaciones de forma eficiente en Python fue una consideración técnica importante, especialmente porque un bajo rendimiento de renderizado podía afectar negativamente la respuesta de los controles y la experiencia general.\n" +
+							"Después de evaluar los frameworks disponibles, seleccionamos la librería Kivy en lugar de PyGame. Kivy ofrecía el rendimiento y las capacidades de gestión de interfaces necesarias para manejar los elementos visuales del juego que requerían actualizaciones frecuentes, al mismo tiempo que permitía mantener la estructura de la experiencia Front-End.\n",
+						id: "graphics"
+					}
+				],
 				goals: {
-					description: "",
-					objectives: []
+					description: "El objetivo principal del proyecto era recrear el atractivo nostálgico de Card-Jitsu mientras se ofrecía una experiencia divertida, justa y atractiva para antiguos jugadores de Club Penguin. Para lograrlo, el proyecto se enfocó en tres objetivos principales:",
+					objectives: [
+						"Crear un oponente de inteligencia artificial desafiante sin hacer que las partidas se sintieran injustas o predeterminadas.",
+						"Implementar un algoritmo de Q-Learning que permita al agente mejorar continuamente su estrategia a medida que se juegan más partidas.",
+						"Permitir que el agente evalúe el estado actual de una partida y seleccione la acción con mayor probabilidad de conducir a la victoria."
+					]
 				},
-				myRole: [],
-				technologies: [],
+				myRole: [
+					{
+						title: "Desarrolladora Front-End",
+						tasks: [
+							"Configurar toda la interfaz",
+							"Configurar las animaciones de los personajes",
+							"Configurar los elementos en movimiento",
+							"Obtener y configurar las imágenes y los efectos visuales",
+							"Configurar la música"
+						],
+						id: "front-end"
+					},
+					{
+						title: "Project Manager",
+						tasks: [
+							"Definir las tareas para todo el equipo",
+							"Asegurar una buena comunicación entre todos los integrantes",
+							"Asegurar que las tareas se completaran y entregaran a tiempo",
+							"Redactar y revisar toda la documentación",
+							"Revisar las diapositivas para asegurar una buena calidad",
+							"Mantener una buena comunicación con el profesor durante todo el proyecto"
+						],
+						id: "pm"
+					}
+				],
+				technologies: ["Python", "Kivy", "Photoshop"],
 				hostedLink: "",
-				githubLink: null,
-				videos: [],
-				photos: null,
-				members: null
+				githubLink: "https://github.com/FernandezDL/Card-Jitsu_Remake.git",
+				videos: ["https://www.youtube.com/watch?v=0QOLgaqp_Ck"],
+				photos: [
+					"/Img/Cardjitsu/cardjitsu1.png",
+					"/Img/Cardjitsu/cardjitsu2.png",
+					"/Img/Cardjitsu/cardjitsu3.png"
+				],
+				members: [
+					{ name: "Daniel Morales" },
+					{ name: "Jennifer Texcón" },
+					{ name: "Emilio Solano" },
+					{ name: "Brandon Sicay" },
+					{ name: "Diana Fernández" },
+				]
 			}
         ],
 

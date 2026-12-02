@@ -87,7 +87,7 @@ export type RoleSection = {
 
 export type Member = {
   name: string;
-  role: string;
+  role?: string;
 }
 
 export type Experience = {

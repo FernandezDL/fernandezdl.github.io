@@ -58,9 +58,9 @@ export const enContent: LocalizedPortfolioContent = {
             index: "About",
             title: "A bit about me",
             introduction:
-                "I'm a Computer Science Engineering graduate and full-stack developer with a strong focus on front-end development. I enjoy translating visual concepts into polished, responsive interfaces that stay faithful to the original design.",
+                "I'm a Computer Science Engineering graduate and full-stack developer with a particular passion for front-end development. I enjoy turning visual concepts into polished, responsive interfaces that stay true to the original design.",
             approach:
-                "My background in development and digital design allows me to approach projects from both a technical and creative perspective. I care about clean implementation, performance, usability, scalability, and the small details that make a product feel complete.",
+                "My background in software development and digital design allows me to approach projects from both a technical and creative perspective. I value clean code, performance, usability, scalability, and the small details that make a digital product feel complete.",
             basedIn: "Based in",
             availability: "Available for",
             oportunities: "Open to opportunities",
@@ -328,7 +328,7 @@ export const enContent: LocalizedPortfolioContent = {
                 image: "/Img/TheLastCourse.png",
                 tags: ["Unity", "C#", "GitHub"],
                 year: 2026,
-                overview: "",
+                overview: "The Last Course is a 3D Isometric Combat-Cooking game where Chef - the world's greatest chef - must cook and kill gastronomical ghouls in order to gain their abilities and heal his ever-fading health.",
                 problems: [{
                     title: "", description: "",
                     id: "0"
@@ -336,11 +336,18 @@ export const enContent: LocalizedPortfolioContent = {
                 goals: { description: "", objectives: [""] },
                 myRole: [],
                 technologies: [],
-                hostedLink: "",
+                hostedLink: "https://mojo-jojoel.itch.io/the-last-course",
                 githubLink: null,
                 videos: [],
                 photos: null,
-                members: null
+                members: [
+                    {name:"Joel van der Lee", role:"Project manager - Tech artist"},
+                    {name:"Kiran Wook", role:"Gameplay programmer"},
+                    {name:"Diana Fernández", role:"Enemy AI programmer"},
+                    {name:"Paul Atwal", role:"Tech artist - Audio programmer - Tech designer"},
+                    {name:"Zander Aguirre", role:"3D artist - Animator - Rigger"},                    
+                    {name:"Luis Lozano", role:"Level designer"},                    
+                ]
             },
             {
 				number: 4,
@@ -349,14 +356,30 @@ export const enContent: LocalizedPortfolioContent = {
 				image: "/Img/Conversation-on-the-sofa/conversation1.png",
 				tags: ["Unity", "C#", "GitHub"],
 				year: 2025,
-				overview: "",
+				overview: "Conversation on the Sofa is an interactive narrative experience about a difficult conversation between two people, Amy and Ethan. This is a short conversation game where the player makes choices that affect the tone and direction of the dialogue.",
 				problems: [],
 				goals: {
 					description: "",
 					objectives: []
 				},
-				myRole: [],
-				technologies: [],
+				myRole: [
+                    {
+						title: "Solo programmer",
+						tasks: [
+							"Creación de la historia y narrativa del juego",
+							"Desarrollo completo del juego",
+						],
+						id: "solo"
+					},
+                ],
+				technologies: [
+                    "Unity",
+					"C#",
+					"Mixamo",
+					"Git & GitHub",
+					"Photoshop",
+					"Meshy"
+                ],
 				hostedLink: "https://fernandezdl.itch.io/conversation-on-the-sofa",
 				githubLink: "https://github.com/FernandezDL/conversation-on-the-sofa.git",
 				videos: [],
@@ -374,8 +397,7 @@ export const enContent: LocalizedPortfolioContent = {
                 image: "/Img/Cardjitsu.png",
                 tags: ["Python", "Photoshop", "Kivy"],
                 year: 2023,
-                overview: "This project is a 2D remake of Card-Jitsu,  the card-based minigame originally featured in the popular game Club Penguin. The game was created as the final project for the Artificial Intelligence class at Universidad del Valle de Guatemala. It offers an approximately two-minute gameplay experience that allows the player to compete against an AI-controlled opponent designed to provide a fair challenge that continuously improves its strategy through repeated matches.\n" +
-                    "The project was planned to be developed over the course of two weeks by a five-person team. My primary roles were Front-End developer and Project Manager, which involved implementing the player-facing experience while coordinating the team’s tasks and development progress.\n",
+                overview: "This project is a 2D remake of Card-Jitsu,  the card-based minigame originally featured in the popular game Club Penguin. The game was created as the final project for the Artificial Intelligence class at Universidad del Valle de Guatemala. It offers an approximately two-minute gameplay experience that allows the player to compete against an AI-controlled opponent designed to provide a fair challenge that continuously improves its strategy through repeated matches.",
                 problems: [
                     {
                         title: "A fair but challenging opponent",
@@ -414,9 +436,19 @@ export const enContent: LocalizedPortfolioContent = {
                 technologies: ["Python", "Kivy", "Photoshop"],
                 hostedLink: "",
                 githubLink: "https://github.com/FernandezDL/Card-Jitsu_Remake",
-                videos: [],
-                photos: null,
-                members: null
+                videos: ["https://www.youtube.com/watch?v=0QOLgaqp_Ck"],
+                photos: [
+					"/Img/Cardjitsu/cardjitsu1.png",
+					"/Img/Cardjitsu/cardjitsu2.png",
+					"/Img/Cardjitsu/cardjitsu3.png"
+				],
+                members: [
+					{ name: "Daniel Morales" },
+					{ name: "Jennifer Texcón" },
+					{ name: "Emilio Solano" },
+					{ name: "Brandon Sicay" },
+					{ name: "Diana Fernández" },
+				]
             }
         ],
 
