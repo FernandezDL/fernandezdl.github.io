@@ -46,7 +46,7 @@ export  default function Challenge({title, challenges}: ProjectChallengesProps) 
 
                             {isOpen && (
                                 <div className="pb-6">
-                                    <p className="leading-relaxed">
+                                    <p className="leading-relaxed whitespace-pre-line">
                                         {challenge.description}
                                     </p>
                                 </div>

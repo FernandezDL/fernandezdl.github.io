@@ -209,7 +209,7 @@ export const enContent: LocalizedPortfolioContent = {
         
         nameSection: {
             role: "Game Developer",
-            statement: "I'm a game developer and technical artist passionate about creating polished, expressive, and responsive game experiences. I enjoy working between art and programming, with a focus on UI, shaders, visual effects, and the small details that make a game feel cohesive and complete.",           
+            statement: "I'm a game developer and technical artist passionate about creating polished, expressive, and engaging game experiences. I enjoy bridging the gap between art and programming, bringing creative ideas to life through interactive and visually cohesive experiences.",           
             contactButton: "Contact",
             viewWorkButton: "View Work",
         },
@@ -227,9 +227,9 @@ export const enContent: LocalizedPortfolioContent = {
             index: "About",
             title: "A bit about me",
             introduction:
-                "I'm a Computer Science Engineering graduate, game developer, and technical artist with experience creating interactive projects in Unity.",
+                "I'm a Computer Science Engineering graduate with specialized training in game programming from Vancouver Film School. My background combines software development, game development, and technical art, allowing me to approach projects from both a technical and creative perspective.",
             approach:
-                "I enjoy working at the intersection of art and programming, developing interfaces, shaders, visual effects, gameplay systems, and optimized assets that contribute to cohesive game experiences.",
+                "I have hands-on experience developing games in Unity, working on gameplay systems, UI, shaders, visual effects, and optimized game assets. I value clean implementation, performance, visual consistency, and the small details that contribute to a cohesive player experience.",
             basedIn: "Based in",
             availability: "Available for",
             oportunities: "Open to opportunities",
@@ -252,11 +252,12 @@ export const enContent: LocalizedPortfolioContent = {
         skills: [
             {number: 1, title: "Game Development", skills: ["Unity", "C#", "Python"]},
             {number: 2, title: "3D Art", skills: ["Blender", "Maya"]},
-            {number: 3, title: "2D Art", skills: ["Adobe Photoshop", "Canva"]},
+            {number: 3, title: "2D Art", skills: ["Adobe Photoshop", "Canva", "Krita"]},
 			{number: 4, title: "Tools & Workflow", skills: ["GitHub", "Microsoft 365", "Google Workspace"]}
         ],
 
         projects: [
+            // ----- PAPERCUT -----
             {
                 number: 1,
                 title: "Papercut",
@@ -270,22 +271,22 @@ export const enContent: LocalizedPortfolioContent = {
                 problems: [
                     {
                         title: "Maintain Gameplay Visibility",
-                        description: "As a bullet hell game, PaperCut often presents the player with numerous enemies, projectiles, effects and environmental elements moving on screen simultaneously. One of the main UI challenges was providing all the information required during gameplay without obstructing the player’s view or distracting them from incoming threats.\n" +
-                            "To address this challenge, we made the decision to minimize the number of traditional HUD elements and incorporated diegetic and gameplay-integrated indicators whenever possible. This allowed the interface to communicate essential information while preserving visibility and keeping the player focused on the action.\n" +
-                            "In the first versions, the HUD had a crosshair that was made from a few different images that were configured to show where the player was shooting and to represented the boost they had left. This design was remade and the original crosshair was replaced with a shader-based solution which, unlike a static image, could be adjusted through parameters in the Inspector and controlled dynamically through code. Having this possibility and liberty allowed the crosshair to change its shape, behaviour, and even become animated according to different gameplay states while avoiding the need for multiple separate assets.\n",
+                        description: "As a bullet hell game, PaperCut often presents the player with numerous enemies, projectiles, effects and environmental elements moving on screen simultaneously. One of the main UI challenges was providing all the information required during gameplay without obstructing the player’s view or distracting them from incoming threats.\n\n" +
+                            "To address this challenge, we made the decision to minimize the number of traditional HUD elements and incorporated diegetic and gameplay-integrated indicators whenever possible. This allowed the interface to communicate essential information while preserving visibility and keeping the player focused on the action.\n\n" +
+                            "In the first versions, the HUD had a crosshair that was made from a few different images that were configured to show where the player was shooting and to represented the boost they had left. This design was remade and the original crosshair was replaced with a shader-based solution which, unlike a static image, could be adjusted through parameters in the Inspector and controlled dynamically through code. Having this possibility and liberty allowed the crosshair to change its shape, behaviour, and even become animated according to different gameplay states while avoiding the need for multiple separate assets.\n\n",
                         id: "gameplay-visibility"
                     },
                     {
                         title: "Visual Identity",
-                        description: "The game contains several scenes, menus, interface elements, and gameplay systems that need to feel as though they belong to the same world. The main challenge was maintaining visual consistency throughout the entire experience while reinforcing the demonic paper-realm setting.\n" +
-                            "To achieve this, I leaned into the game’s book and paper themes and applied them consistently across the interface. HUD elements, menus, typography, and other graphical assets were designed to feel like parts of the same handmade storybook world.\n" +
-                            "I also established a consistent color palette and typography throughout the different scenes. The interface primarily uses the same two shades of blue and two shades of pink associated with Little Susie. This visually connects the UI to her personality, tates, and imagination while giving the overall experience a recognizable identity.\n",
+                        description: "The game contains several scenes, menus, interface elements, and gameplay systems that need to feel as though they belong to the same world. The main challenge was maintaining visual consistency throughout the entire experience while reinforcing the demonic paper-realm setting.\n\n" +
+                            "To achieve this, I leaned into the game’s book and paper themes and applied them consistently across the interface. HUD elements, menus, typography, and other graphical assets were designed to feel like parts of the same handmade storybook world.\n\n" +
+                            "I also established a consistent color palette and typography throughout the different scenes. The interface primarily uses the same two shades of blue and two shades of pink associated with Little Susie. This visually connects the UI to her personality, tates, and imagination while giving the overall experience a recognizable identity.\n\n",
                         id: "visual-identity"
                     },
                     {
                         title: "Making Susie Stand Out from the World",
-                        description: "From the beginning of the project, one of our main artistic goals was to make Little Susie visually distinct from the demonic paper realm. However, this contrast needed to remain consistent across the character, UI, effects, and surrounding environment.\n" +
-                            "In addition to carrying Susie’s color palette into the interface, I incorporated small animated details to make the presentation feel more expressive and visually appealing. Colorful effects such as rainbows and glitter were used to emphasize her presence and reinforce the contrast between her playful personality and the muted, papery world around her.\n",
+                        description: "From the beginning of the project, one of our main artistic goals was to make Little Susie visually distinct from the demonic paper realm. However, this contrast needed to remain consistent across the character, UI, effects, and surrounding environment.\n\n" +
+                            "In addition to carrying Susie’s color palette into the interface, I incorporated small animated details to make the presentation feel more expressive and visually appealing. Colorful effects such as rainbows and glitter were used to emphasize her presence and reinforce the contrast between her playful personality and the muted, papery world around her.\n\n",
                         id: "susie-visibility"
                     }
                 ],
@@ -321,6 +322,8 @@ export const enContent: LocalizedPortfolioContent = {
                     {name:"Diana Fernandez", role:"UI & 2D artist - Technical artist - 3D prop modeler"},                    
                 ]
             },
+
+            // ----- THE LAST COURSE -----
             {
                 number: 2,
                 title: "The Last Course",
@@ -329,17 +332,49 @@ export const enContent: LocalizedPortfolioContent = {
                 tags: ["Unity", "C#", "GitHub"],
                 year: 2026,
                 overview: "The Last Course is a 3D Isometric Combat-Cooking game where Chef - the world's greatest chef - must cook and kill gastronomical ghouls in order to gain their abilities and heal his ever-fading health.",
-                problems: [{
-                    title: "", description: "",
-                    id: "0"
-                }],
-                goals: { description: "", objectives: [""] },
-                myRole: [],
-                technologies: [],
+                problems: [
+                    {
+                    id: "0",
+                    title: "Enemy Identity and Combat Diversity", 
+                    description: "One of the main challenges of the project was ensuring that each enemy had its own identity, not only through its visual appearance but also through its behavior and attack mechanics.\n\n"+
+                        "It was necessary to define how each enemy would interact with the player, navigate the environment, and approach combat. If all enemies shared similar behavioral patterns, the combat experience could become repetitive and predictable.\n\n" +
+                        "Therefore, the challenge was to develop enemies that presented different types of threats and encouraged players to adapt their strategies during combat encounters.",
+                    },
+                    {
+                    id: "1",
+                    title: "Enemy Behavior and Decision-Making", 
+                    description: "Another challenge was translating each enemy's design concept into functional behavior systems within the game.\n\n" + 
+                        "Each enemy required its own set of rules for movement, player detection, attacks, and reactions to the player's actions. This involved considering different scenarios and defining how enemies should respond to changes in the player's position and distance.\n\n" +
+                        "The complexity increased for enemies that needed to alternate between different behaviors, such as approaching, attacking, and retreating, while ensuring smooth and consistent transitions that felt natural during combat." ,
+                    },
+                    {
+                    id: "2",
+                    title: "Time and Resource Constraints", 
+                    description: "During the early stages of the project, five different enemies were originally planned. However, developing each enemy required collaboration across multiple disciplines, including game design, 3D modeling, rigging, animation, programming, and visual effects.\n\n" + 
+                        "Due to these dependencies and the team's limited time and resources, maintaining the original scope posed a risk to both the quality and completion of the project.\n\n" + 
+                        "The challenge was to find a balance between enemy variety, implementation complexity, and the team's production capacity without compromising the intended combat experience",
+                    },
+                ],
+                goals: { 
+                    description: "The main goal was to develop a dynamic and engaging combat experience through a variety of enemies that encourage players to adapt their strategies throughout the game. To accomplish this, the project focused on four key objectives:", 
+                    objectives: [
+                        "Design and implement enemies with distinct behaviors, movement patterns, and attack mechanics, giving each enemy a unique identity",
+                        "Develop AI systems that allow enemies to respond dynamically to the player's position and movements",
+                        "Create diverse combat encounters that encourage players to adapt their strategies based on each enemy's strengths, weaknesses, and attack patterns",
+                        "Define a realistic development scope that balances gameplay variety, technical complexity, and available production resources without compromising the quality of the final experience"] 
+                },
+                myRole: [
+                    {
+                        title: "Enemy AI Programmer", 
+                        tasks: ["Implementing enemy behavior and movement", "Develop enemy state machines"],
+                        id: "enemy-programmer"
+                    },
+                ],
+                technologies: ["Unity", "C#", "Shader graph and HLSL", "Git & Github", "Photoshop"],
                 hostedLink: "https://mojo-jojoel.itch.io/the-last-course",
                 githubLink: null,
-                videos: [],
-                photos: null,
+                videos: ["https://youtu.be/_0N0nNfynUo"],
+                photos: ["/Img/TheLastCourse/TLC1.png", "/Img/TheLastCourse/TLC2.png", "/Img/TheLastCourse/TLC3.png"],
                 members: [
                     {name:"Joel van der Lee", role:"Project manager - Tech artist"},
                     {name:"Kiran Wook", role:"Gameplay programmer"},
@@ -349,6 +384,8 @@ export const enContent: LocalizedPortfolioContent = {
                     {name:"Luis Lozano", role:"Level designer"},                    
                 ]
             },
+
+            // ----- CONVERSATION ON THE SOFA -----
             {
 				number: 4,
 				title: "Conversation on the sofa",
@@ -356,18 +393,40 @@ export const enContent: LocalizedPortfolioContent = {
 				image: "/Img/Conversation-on-the-sofa/conversation1.png",
 				tags: ["Unity", "C#", "GitHub"],
 				year: 2025,
-				overview: "Conversation on the Sofa is an interactive narrative experience about a difficult conversation between two people, Amy and Ethan. This is a short conversation game where the player makes choices that affect the tone and direction of the dialogue.",
-				problems: [],
+				overview: "Conversation on the Sofa is a 3D, first person, interactive narrative experience about a difficult conversation between two people, Amy and Ethan. This is a short conversation game where the player makes choices that affect the tone and direction of the dialogue.",
+				problems: [
+                    {
+                        id: "0",
+                        title: "Limited Time + Limited Knowledge",
+                        description: "One of the main challenges was the limited development time, as a fully functional game had to be designed, developed, and delivered within four days. Additionally, my experience in game development was very limited. Although I had a programming background from my university education, I had no more than four months of experience in game development and implementation.\n\n"+
+                            "These limitations presented both a technical and creative challenge, as I needed to come up with an idea with a realistic scope that would allow me to make the most of my existing knowledge and available resources without compromising the quality of the final experience."
+                    },
+                    {
+                        id: "1",
+                        title: "Impostor Syndrome",
+                        description: "Beyond the technical challenges, one of the greatest obstacles I faced during the development of the project was overcoming impostor syndrome. With limited experience in game development, I constantly found myself questioning my abilities and knowledge, especially when comparing myself to other participants who had more experience in the field.\n\n"+
+                        "My insecurity and fear of not being up to the level of the competition led me to doubt the quality of my idea and my ability to develop it independently. This challenge involved not only bringing the idea to life but also learning to trust my abilities, recognize the value of my previous experience, and overcome my own perceived limitations."
+                    }
+                ],
 				goals: {
-					description: "",
-					objectives: []
+					description: "The main goal of the project was to create an engaging narrative-driven game that explores the impact of conversations and personal decisions while working within the time and technical constraints of a Game Jam. To accomplish this, the project focused on three key objectives:",
+					objectives: [
+                        "Create an immersive narrative experience that encourages players to connect emotionally with the characters and their story", 
+                        "Implement an interactive dialogue system in which the player's decisions influence the progression and outcome of the story", 
+                        "Develop a complete, cohesive, and functional game within the limited timeframe, making effective use of existing knowledge and available resources"
+                    ]
 				},
 				myRole: [
                     {
 						title: "Solo programmer",
 						tasks: [
-							"Creación de la historia y narrativa del juego",
-							"Desarrollo completo del juego",
+							"Narrative design",
+                            "Implementing gameplay",
+							"Designing and implementing game mechanics",
+                            "Developing the interactive dialogue system",
+                            "Integrating narrative decisions",
+                            "Creating and implementing user interface",
+                            "Testing the game"
 						],
 						id: "solo"
 					},
@@ -390,6 +449,8 @@ export const enContent: LocalizedPortfolioContent = {
 				],
 				members: null
 			},
+
+            // ----- CARD-JITSU REMAKE -----
             {
                 number: 3,
                 title: "Card-Jitsu Remake",
@@ -401,21 +462,21 @@ export const enContent: LocalizedPortfolioContent = {
                 problems: [
                     {
                         title: "A fair but challenging opponent",
-                        description: "One of the mian problems identified in the original game was that the NPC opponent was impossible to defeat until the player would reach a certain level of game experience. For our remake, the main challenge was creating an AI agent capable of providing a difficult yet fair match, in which the player wouldn’t feel that the outcome was predetermined.\n" +
-                            "To achieve this balance, we implemented a Q-Learning algorithm that allowed the agent to improve its strategy through trial and error. Rather than following a fixed set of predefined steps, the agent learned to evaluate different actions based on the game rules and their results during previous matches.\n" +
-                            "The agent was initially trained through more than 40,000 simulated matches, and then with more than over 100 matches against real players, which helped the model adapt to decisions and patterns that were not necessarily represented during the simulations.\n",
+                        description: "One of the mian problems identified in the original game was that the NPC opponent was impossible to defeat until the player would reach a certain level of game experience. For our remake, the main challenge was creating an AI agent capable of providing a difficult yet fair match, in which the player wouldn’t feel that the outcome was predetermined.\n\n" +
+                            "To achieve this balance, we implemented a Q-Learning algorithm that allowed the agent to improve its strategy through trial and error. Rather than following a fixed set of predefined steps, the agent learned to evaluate different actions based on the game rules and their results during previous matches.\n\n" +
+                            "The agent was initially trained through more than 40,000 simulated matches, and then with more than over 100 matches against real players, which helped the model adapt to decisions and patterns that were not necessarily represented during the simulations.\n\n",
                         id: "fair-opponent"
                     },
                     {
                         title: "The Agent's Strategy",
-                        description: "Another important challenge was determining what behaviour the AI should prioritize. We considered two primary approaches: selecting actions that maximized its chances of winning or selecting safer actions that minimized its chances of losing.\n" +
-                            "We ultimately decided to prioritize winning. This produced a more proactive opponent that actively worked toward a victory condition instead of repeatedly choosing defensive actions. It also made matches feel more dynamic and engaging for the player.\n",
+                        description: "Another important challenge was determining what behaviour the AI should prioritize. We considered two primary approaches: selecting actions that maximized its chances of winning or selecting safer actions that minimized its chances of losing.\n\n" +
+                            "We ultimately decided to prioritize winning. This produced a more proactive opponent that actively worked toward a victory condition instead of repeatedly choosing defensive actions. It also made matches feel more dynamic and engaging for the player.\n\n",
                         id: "strategy"
                     },
                     {
                         title: "Managing Real-Time Graphics",
-                        description: "This game contains multiple animated and interactive graphical elements that must be updated frequently during each match. Managing these continuous updates efficiently in Python was therefore an important technical consideration, particularly because poor rendering performance could negatively affect input responsiveness and the overall experience.\n" +
-                            "After evaluating the available frameworks, we selected the Kivy library instead of PyGame. Kivy provided the performance and interface-management capabilities required to handle the game’s frequently updating visual elements while supporting the structure of the Front-End experience.\n",
+                        description: "This game contains multiple animated and interactive graphical elements that must be updated frequently during each match. Managing these continuous updates efficiently in Python was therefore an important technical consideration, particularly because poor rendering performance could negatively affect input responsiveness and the overall experience.\n\n" +
+                            "After evaluating the available frameworks, we selected the Kivy library instead of PyGame. Kivy provided the performance and interface-management capabilities required to handle the game’s frequently updating visual elements while supporting the structure of the Front-End experience.\n\n",
                         id: "graphics"
                     }
                 ],

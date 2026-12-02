@@ -241,29 +241,30 @@ export const esContent: LocalizedPortfolioContent = {
         ],
 
 		projects: [
-            {
+            // ---- PAPERCUT -----
+			{
 				number: 1, title: "Papercut", description: "Juego 3D de tipo 'Bullet-Hell'", image: "/Img/papercut2.png", tags: ["Unity", "C#", "Photoshop", "GitHub", "Blender"], year: 2026,
-				overview: "Papercut es un juego 3D de acción Bullet Hell con perspectica de tercera persona desarrollado en Unity. Creado como peroyecto final del programa Programming for Games, Web & Mobile Development de Vancouver Film School, ofrece una experiencia de ritmo rápido de 10 minutos.\n" +
+				overview: "Papercut es un juego 3D de acción Bullet Hell con perspectica de tercera persona desarrollado en Unity. Creado como peroyecto final del programa Programming for Games, Web & Mobile Development de Vancouver Film School, ofrece una experiencia de ritmo rápido de 10 minutos.\n\n" +
 					"El juego sigue a SUsie, una niña de 7 años que es transportada a un reino demoniaco hecho de papel de origami. Armada con unas tijeras máginas gigantes, deberá abrirse paso luchando a través del reino para rescatar a Mr. Business -su osito de peluche y mejor amigo- y encontrar el camino de regreso a casa.",
 				problems: [
 					{
 						title: "Visibilidad en el juego",
-						description: "Como juego bullet hell, PaperCut presenta al jugador numerosos enemigos, proyectiles, efectos y elementos del entorno moviéndose simultáneamente en pantalla. Uno de los principales desafíos de la UI fue proporcionar toda la información necesaria durante el juego sin obstruir la visión del jugador ni distraerlo de las amenazas que se aproximan.\n" +
-							"Para abordar este desafío, decidimos minimizar la cantidad de elementos tradicionales del HUD e incorporar indicadores diegéticos e integrados al gameplay siempre que fuera posible. Esto permitió que la interfaz comunique información esencial, preserve la visibilidad y mantenga al jugador concentrado en la acción.\n" +
-							"En las primeras versiones, el HUD contaba con una mira creada a partir de varias imágenes configuradas para mostrar hacia dónde disparaba el jugador y representar el impulso que aún tenía disponible. Este diseño se rehízo y la mira original fue reemplazada por una solución basada en shaders que, a diferencia de una imagen estática, podía ajustarse mediante parámetros en el inspector y controlarse dinámicamente por medio de código. Esta flexibilidad permitió modificar su forma y comportamiento, e incluso animarla según los diferentes estados del juego, sin necesidad de utilizar múltiples recursos gráficos separados.\n",
+						description: "Como juego bullet hell, PaperCut presenta al jugador numerosos enemigos, proyectiles, efectos y elementos del entorno moviéndose simultáneamente en pantalla. Uno de los principales desafíos de la UI fue proporcionar toda la información necesaria durante el juego sin obstruir la visión del jugador ni distraerlo de las amenazas que se aproximan.\n\n" +
+							"Para abordar este desafío, decidimos minimizar la cantidad de elementos tradicionales del HUD e incorporar indicadores diegéticos e integrados al gameplay siempre que fuera posible. Esto permitió que la interfaz comunique información esencial, preserve la visibilidad y mantenga al jugador concentrado en la acción.\n\n" +
+							"En las primeras versiones, el HUD contaba con una mira creada a partir de varias imágenes configuradas para mostrar hacia dónde disparaba el jugador y representar el impulso que aún tenía disponible. Este diseño se rehízo y la mira original fue reemplazada por una solución basada en shaders que, a diferencia de una imagen estática, podía ajustarse mediante parámetros en el inspector y controlarse dinámicamente por medio de código. Esta flexibilidad permitió modificar su forma y comportamiento, e incluso animarla según los diferentes estados del juego, sin necesidad de utilizar múltiples recursos gráficos separados.\n\n",
 						id: "gameplay-visibility"
 					},
 					{
 						title: "Identidad visual",
-						description: "El juego contiene varias escenas, menús, elementos de interfaz y sistemas de gameplay que debían sentirse como parte de un mismo mundo. El principal desafío fue mantener la consistencia visual a lo largo de toda la experiencia y, al mismo tiempo, reforzar la ambientación del reino demoníaco de papel.\n" +
-							"Para lograrlo, me basé en las temáticas de libros y papel del juego y las apliqué de manera consistente en toda la interfaz. Los elementos del HUD, los menús, la tipografía y los demás recursos gráficos fueron diseñados para sentirse como parte de un mismo mundo de cuento ilustrado y hecho a mano.\n" +
-							"También establecí una paleta de colores y una tipografía consistentes en las diferentes escenas. La interfaz utiliza principalmente dos tonos de azul y dos tonos de rosado asociados con Susie. Esto conecta visualmente la UI con su personalidad, sus gustos y su imaginación, al mismo tiempo que le otorga una identidad reconocible a la experiencia general.\n",
+						description: "El juego contiene varias escenas, menús, elementos de interfaz y sistemas de gameplay que debían sentirse como parte de un mismo mundo. El principal desafío fue mantener la consistencia visual a lo largo de toda la experiencia y, al mismo tiempo, reforzar la ambientación del reino demoníaco de papel.\n\n" +
+							"Para lograrlo, me basé en las temáticas de libros y papel del juego y las apliqué de manera consistente en toda la interfaz. Los elementos del HUD, los menús, la tipografía y los demás recursos gráficos fueron diseñados para sentirse como parte de un mismo mundo de cuento ilustrado y hecho a mano.\n\n" +
+							"También establecí una paleta de colores y una tipografía consistentes en las diferentes escenas. La interfaz utiliza principalmente dos tonos de azul y dos tonos de rosado asociados con Susie. Esto conecta visualmente la UI con su personalidad, sus gustos y su imaginación, al mismo tiempo que le otorga una identidad reconocible a la experiencia general.\n\n",
 						id: "visual-identity"
 					},
 					{
 						title: "Hacer que Susie destaque",
-						description: "Desde el inicio del proyecto, uno de nuestros principales objetivos artísticos fue hacer que Susie se distinguiera visualmente del reino demoníaco de papel. Sin embargo, este contraste debía mantenerse de manera consistente en el personaje, la UI, los efectos y el entorno que la rodeaba.\n" +
-							"Además de incorporar la paleta de colores de Susie en la interfaz, añadí pequeños detalles animados para lograr una presentación más expresiva y visualmente atractiva. Se utilizaron efectos coloridos, como arcoíris y destellos, para enfatizar su presencia y reforzar el contraste entre su personalidad juguetona y el mundo apagado y hecho de papel que la rodeaba.\n",
+						description: "Desde el inicio del proyecto, uno de nuestros principales objetivos artísticos fue hacer que Susie se distinguiera visualmente del reino demoníaco de papel. Sin embargo, este contraste debía mantenerse de manera consistente en el personaje, la UI, los efectos y el entorno que la rodeaba.\n\n" +
+							"Además de incorporar la paleta de colores de Susie en la interfaz, añadí pequeños detalles animados para lograr una presentación más expresiva y visualmente atractiva. Se utilizaron efectos coloridos, como arcoíris y destellos, para enfatizar su presencia y reforzar el contraste entre su personalidad juguetona y el mundo apagado y hecho de papel que la rodeaba.\n\n",
 						id: "susie-visibility"
 					}
 				],
@@ -351,59 +352,125 @@ export const esContent: LocalizedPortfolioContent = {
 				}
 			]
 			},
-            {
-				number: 2, title: "The Last Course", description: "Juego de combate y cocina isométrico", image: "/Img/TheLastCourse.png", tags: ["Unity", "C#", "GitHub"], year: 2026,
-				overview: "«The Last Course» es un juego isométrico 3D de combate y cocina en el que Chef —el mejor chef del mundo— debe cocinar y acabar con unos monstruos gastronómicos para hacerse con sus habilidades y recuperar su salud, que se va agotando cada vez más.",
-				problems: [],
-				goals: {
-					description: "",
-					objectives: []
-				},
-				myRole: [],
-				technologies: [],
-				hostedLink: "https://mojo-jojoel.itch.io/the-last-course",
-				githubLink: null,
-				videos: [],
-				photos: null,
-				members: [
-                    {name:"Joel van der Lee", role:"Project manager - Tech artist"},
-                    {name:"Kiran Wook", role:"Gameplay programmer"},
-                    {name:"Diana Fernández", role:"Enemy AI programmer"},
-                    {name:"Paul Atwal", role:"Tech artist - Audio programmer - Tech designer"},
-                    {name:"Zander Aguirre", role:"3D artist - Animator - Rigger"},                    
-                    {name:"Luis Lozano", role:"Level designer"},                    
-                ]
-			},
+
+			// ---- THE LAST COURSE -----
 			{
-				number: 4,
-				title: "Conversation on the sofa",
-				description: "Juego de desición narrativa",
-				image: "/Img/Conversation-on-the-sofa/conversation1.png",
+				number: 2,
+				title: "The Last Course",
+				description: "Juego de combate y cocina con perspectiva isométrica",
+				image: "/Img/TheLastCourse.png",
 				tags: ["Unity", "C#", "GitHub"],
-				year: 2025,
-				overview: "Conversation on the sofa es una experiencia narrativa interactiva sobre una conversación difícil entre dos personas, Amy y Ethan. Es un juego conversacional corto en el que el jugador toma decisiones que afectan el tono y el rumbo del diálogo.",
+				year: 2026,
+				overview: "«The Last Course» es un videojuego en 3D con perspectiva isométrica que combina combate y cocina, en el que Chef, el mejor cocinero del mundo, debe derrotar y cocinar monstruos gastronómicos para adquirir sus habilidades y recuperar su salud, que disminuye constantemente.",
 				problems: [
 					{
-						title: "Tema tiempo",
-						description: "",
-						id: "time"
+						id: "0",
+						title: "Identidad de los enemigos y diversidad de combate",
+						description: "Uno de los principales desafíos del proyecto fue conseguir que cada enemigo tuviera una identidad propia, no solamente a través de su apariencia visual, sino también mediante su comportamiento y sus mecánicas de ataque.\n\n" +
+							"Era necesario definir cómo cada enemigo interactuaría con el jugador, se desplazaría por el entorno y abordaría el combate. Si todos los enemigos compartían patrones de comportamiento similares, la experiencia de combate podía volverse repetitiva y predecible.\n\n" +
+							"Por lo tanto, el desafío consistía en desarrollar enemigos que representaran diferentes tipos de amenazas y motivaran al jugador a adaptar sus estrategias durante los enfrentamientos.",
 					},
 					{
-						title: "Síndrome del impostor",
-						description: "",
-						id: "impostor-syndrome"
+						id: "1",
+						title: "Comportamiento y toma de decisiones de los enemigos",
+						description: "Otro de los desafíos consistió en trasladar los conceptos de diseño de cada enemigo a sistemas de comportamiento funcionales dentro del videojuego.\n\n" +
+							"Cada enemigo requería sus propias reglas de movimiento, detección del jugador, ataque y reacción ante las acciones del jugador. Esto implicaba considerar diferentes escenarios y definir cómo debían responder ante cambios en la posición y distancia del jugador.\n\n" +
+							"La complejidad aumentaba en aquellos enemigos que necesitaban alternar entre diferentes comportamientos, como acercarse, atacar o retirarse, garantizando transiciones fluidas y coherentes que se sintieran naturales durante el combate.",
+					},
+					{
+						id: "2",
+						title: "Limitaciones de tiempo y recursos",
+						description: "Durante las primeras etapas del proyecto se contempló la implementación de cinco enemigos diferentes. Sin embargo, el desarrollo de cada enemigo requería la colaboración de distintas disciplinas, incluyendo diseño de videojuegos, modelado 3D, rigging, animación, programación y efectos visuales.\n\n" +
+							"Debido a estas dependencias y a las limitaciones de tiempo y recursos del equipo, mantener el alcance inicialmente planteado representaba un riesgo tanto para la calidad como para la finalización del proyecto.\n\n" +
+							"El desafío consistía en encontrar un equilibrio entre la variedad de enemigos, la complejidad de su implementación y la capacidad de producción del equipo, sin comprometer la experiencia de combate que se buscaba ofrecer al jugador.",
 					},
 				],
 				goals: {
-					description: "",
-					objectives: []
+					description: "El objetivo principal fue desarrollar una experiencia de combate dinámica y atractiva mediante una variedad de enemigos que motivaran al jugador a adaptar sus estrategias a lo largo del juego. Para lograrlo, el proyecto se centró en cuatro objetivos clave:",
+					objectives: [
+						"Diseñar e implementar enemigos con comportamientos, patrones de movimiento y mecánicas de ataque distintivos, otorgando una identidad propia a cada uno",
+						"Desarrollar sistemas de inteligencia artificial que permitan a los enemigos responder dinámicamente a la posición y los movimientos del jugador",
+						"Crear enfrentamientos variados que motiven al jugador a adaptar sus estrategias según las fortalezas, debilidades y patrones de ataque de cada enemigo",
+						"Definir un alcance de desarrollo realista que equilibre la variedad de las mecánicas de juego, la complejidad técnica y los recursos de producción disponibles, sin comprometer la calidad de la experiencia final"
+					]
 				},
 				myRole: [
 					{
-						title: "Solo programmer",
+						title: "Programadora de IA de enemigos",
 						tasks: [
-							"Creación de la historia y narrativa del juego",
-							"Desarrollo completo del juego",
+							"Implementación del comportamiento y movimiento de los enemigos",
+							"Desarrollo de máquinas de estados para los enemigos"
+						],
+						id: "enemy-programmer"
+					},
+				],
+				technologies: [
+					"Unity",
+					"C#",
+					"Shader Graph y HLSL",
+					"Git y GitHub",
+					"Photoshop"
+				],
+				hostedLink: "https://mojo-jojoel.itch.io/the-last-course",
+				githubLink: null,
+				videos: ["https://youtu.be/_0N0nNfynUo"],
+				photos: [
+					"/Img/TheLastCourse/TLC1.png",
+					"/Img/TheLastCourse/TLC2.png",
+					"/Img/TheLastCourse/TLC3.png"
+				],
+				members: [
+					{name: "Joel van der Lee", role: "Gestor de proyectos - Artista técnico"},
+					{name: "Kiran Wook", role: "Programador de gameplay"},
+					{name: "Diana Fernández", role: "Programadora de IA de enemigos"},
+					{name: "Paul Atwal", role: "Artista técnico - Programador de audio - Diseñador técnico"},
+					{name: "Zander Aguirre", role: "Artista 3D - Animador - Rigger"},
+					{name: "Luis Lozano", role: "Diseñador de niveles"},
+				]
+			},
+
+            // ----- CONVERSATION ON THE SOFA -----
+			{
+				number: 4,
+				title: "Conversation on the Sofa",
+				description: "Juego narrativo basado en decisiones",
+				image: "/Img/Conversation-on-the-sofa/conversation1.png",
+				tags: ["Unity", "C#", "GitHub"],
+				year: 2025,
+				overview: "«Conversation on the Sofa» es una experiencia narrativa interactiva en 3D y en primera persona que gira en torno a una conversación difícil entre dos personas, Amy y Ethan. Es un videojuego narrativo de corta duración en el que el jugador toma decisiones que afectan el tono y el rumbo del diálogo.",
+				problems: [
+					{
+						id: "0",
+						title: "Tiempo limitado + conocimiento limitado",
+						description: "Uno de los principales desafíos fue el tiempo limitado para el desarrollo del videojuego, pues en cuatro días se debía diseñar, desarrollar y entregar un videojuego completamente funcional. Adicionalmente, mi experiencia en el desarrollo de videojuegos era muy limitada. Aunque contaba con conocimientos de programación gracias a mi formación universitaria, mi experiencia en la creación e implementación de videojuegos no superaba los cuatro meses.\n\n" +
+							"Estas limitaciones representaron un reto tanto técnico como creativo, pues era necesario plantear una idea con un alcance realista que me permitiera aprovechar al máximo mis conocimientos y los recursos disponibles, sin comprometer la calidad de la experiencia final."
+					},
+					{
+						id: "1",
+						title: "Síndrome del impostor",
+						description: "Además de los desafíos técnicos, uno de los mayores retos durante el desarrollo del proyecto fue enfrentar el síndrome del impostor. Al contar con poca experiencia en el desarrollo de videojuegos, constantemente me encontraba cuestionando mis capacidades y conocimientos, especialmente al compararme con otros participantes que tenían mayor experiencia en esta área.\n\n" +
+							"La inseguridad y el miedo a no estar a la altura de la competencia generaban dudas sobre la calidad de mi idea y mi capacidad para desarrollarla de manera individual. Este desafío no solo implicaba llevar la idea a la realidad, sino también aprender a confiar en mis habilidades, reconocer el valor de mi experiencia previa y superar las limitaciones que yo misma percibía."
+					}
+				],
+				goals: {
+					description: "El objetivo principal del proyecto fue crear un videojuego narrativo atractivo que explorara el impacto de las conversaciones y las decisiones personales, considerando las limitaciones de tiempo y conocimiento técnico de una Game Jam. Para lograrlo, el proyecto se centró en tres objetivos clave:",
+					objectives: [
+						"Crear una experiencia narrativa inmersiva que motive al jugador a conectar emocionalmente con los personajes y su historia",
+						"Implementar un sistema de diálogos interactivo en el que las decisiones del jugador influyan en el desarrollo y desenlace de la historia",
+						"Desarrollar un videojuego completo, cohesivo y funcional dentro del tiempo establecido, aprovechando eficientemente los conocimientos y recursos disponibles"
+					]
+				},
+				myRole: [
+					{
+						title: "Programadora independiente",
+						tasks: [
+							"Diseño narrativo",
+							"Implementación de gameplay",
+							"Diseño e implementación de las mecánicas del videojuego",
+							"Desarrollo del sistema de diálogos interactivo",
+							"Integración de decisiones narrativas",
+							"Creación e implementación de la interfaz de usuario",
+							"Realización de pruebas del videojuego"
 						],
 						id: "solo"
 					},
@@ -412,7 +479,7 @@ export const esContent: LocalizedPortfolioContent = {
 					"Unity",
 					"C#",
 					"Mixamo",
-					"Git & GitHub",
+					"Git y GitHub",
 					"Photoshop",
 					"Meshy"
 				],
@@ -426,27 +493,29 @@ export const esContent: LocalizedPortfolioContent = {
 				],
 				members: null
 			},
+
+			// ----- CARD-JITSU -----
             {
 				number: 3, title: "Card-Jitsu Remake", description: "Remake del juego de Club Penguin", image: "/Img/Cardjitsu.png", tags: ["Python", "Photoshop", "Kivy"], year: 2023,
 				overview: "Este proyecto es un remake 2D de Card-Jitsu, el minijuego de cartas originalmente presentado en el popular juego Club Penguin. El juego fue creado como proyecto final del curso de Inteligencia Artificial en la Universidad del Valle de Guatemala. Ofrece una experiencia de juego de aproximadamente dos minutos que permite al jugador competir contra un oponente controlado por inteligencia artificial, diseñado para ofrecer un desafío justo y mejorar continuamente su estrategia a través de partidas repetidas.",
 				problems: [
 					{
 						title: "Un oponente justo pero desafiante",
-						description: "Uno de los principales problemas identificados en el juego original era que el oponente NPC resultaba imposible de derrotar hasta que el jugador alcanzaba cierto nivel de experiencia. Para nuestro remake, el reto principal fue crear un agente de inteligencia artificial capaz de ofrecer una partida difícil pero justa, en la que el jugador no sintiera que el resultado estaba predeterminado.\n" +
-							"Para lograr este equilibrio, implementamos un algoritmo de Q-Learning que permitía al agente mejorar su estrategia mediante prueba y error. En lugar de seguir un conjunto fijo de pasos predefinidos, el agente aprendía a evaluar distintas acciones con base en las reglas del juego y en los resultados obtenidos durante partidas anteriores.\n" +
+						description: "Uno de los principales problemas identificados en el juego original era que el oponente NPC resultaba imposible de derrotar hasta que el jugador alcanzaba cierto nivel de experiencia. Para nuestro remake, el reto principal fue crear un agente de inteligencia artificial capaz de ofrecer una partida difícil pero justa, en la que el jugador no sintiera que el resultado estaba predeterminado.\n\n" +
+							"Para lograr este equilibrio, implementamos un algoritmo de Q-Learning que permitía al agente mejorar su estrategia mediante prueba y error. En lugar de seguir un conjunto fijo de pasos predefinidos, el agente aprendía a evaluar distintas acciones con base en las reglas del juego y en los resultados obtenidos durante partidas anteriores.\n\n" +
 							"El agente fue entrenado inicialmente mediante más de 40,000 partidas simuladas y posteriormente con más de 100 partidas contra jugadores reales, lo que ayudó al modelo a adaptarse a decisiones y patrones que no necesariamente estaban representados durante las simulaciones.\n",
 						id: "fair-opponent"
 					},
 					{
 						title: "La estrategia del agente",
-						description: "Otro reto importante fue determinar qué comportamiento debía priorizar la inteligencia artificial. Consideramos dos enfoques principales: seleccionar acciones que maximizaran sus probabilidades de ganar o elegir acciones más seguras que minimizaran sus probabilidades de perder.\n" +
-							"Finalmente decidimos priorizar la victoria. Esto produjo un oponente más proactivo, que trabajaba activamente para alcanzar una condición de victoria en lugar de elegir repetidamente acciones defensivas. También hizo que las partidas se sintieran más dinámicas y atractivas para el jugador.\n",
+						description: "Otro reto importante fue determinar qué comportamiento debía priorizar la inteligencia artificial. Consideramos dos enfoques principales: seleccionar acciones que maximizaran sus probabilidades de ganar o elegir acciones más seguras que minimizaran sus probabilidades de perder.\n\n" +
+							"Finalmente decidimos priorizar la victoria. Esto produjo un oponente más proactivo, que trabajaba activamente para alcanzar una condición de victoria en lugar de elegir repetidamente acciones defensivas. También hizo que las partidas se sintieran más dinámicas y atractivas para el jugador.\n\n",
 						id: "strategy"
 					},
 					{
 						title: "Gestión de gráficos en tiempo real",
-						description: "Este juego contiene múltiples elementos gráficos animados e interactivos que deben actualizarse constantemente durante cada partida. Por esta razón, gestionar estas actualizaciones de forma eficiente en Python fue una consideración técnica importante, especialmente porque un bajo rendimiento de renderizado podía afectar negativamente la respuesta de los controles y la experiencia general.\n" +
-							"Después de evaluar los frameworks disponibles, seleccionamos la librería Kivy en lugar de PyGame. Kivy ofrecía el rendimiento y las capacidades de gestión de interfaces necesarias para manejar los elementos visuales del juego que requerían actualizaciones frecuentes, al mismo tiempo que permitía mantener la estructura de la experiencia Front-End.\n",
+						description: "Este juego contiene múltiples elementos gráficos animados e interactivos que deben actualizarse constantemente durante cada partida. Por esta razón, gestionar estas actualizaciones de forma eficiente en Python fue una consideración técnica importante, especialmente porque un bajo rendimiento de renderizado podía afectar negativamente la respuesta de los controles y la experiencia general.\n\n" +
+							"Después de evaluar los frameworks disponibles, seleccionamos la librería Kivy en lugar de PyGame. Kivy ofrecía el rendimiento y las capacidades de gestión de interfaces necesarias para manejar los elementos visuales del juego que requerían actualizaciones frecuentes, al mismo tiempo que permitía mantener la estructura de la experiencia Front-End.\n\n",
 						id: "graphics"
 					}
 				],
